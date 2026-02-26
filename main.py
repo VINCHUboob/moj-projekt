@@ -1,37 +1,33 @@
-import numpy as np 
+  ''' 
+
+  To jest bylejaki program w Pythonie do ilustracji działania Gita. 
 
    
 
-  def add(a, b): 
+  Autor: Name 
 
-      return a + b 
-
-   
-
-  def subtract(a, b): 
-
-      return a - b 
+  ''' 
 
    
 
-  def multiply(a, b): 
-
-      return a * b 
+  import numpy as np 
 
    
 
-  def divide(a, b): 
-
-      return a / b 
+  if __name__ == '__main__': 
 
    
 
-  if __name__ == "__main__": 
+      print("Oto bylejaki program w Pythonie") 
 
-      print(add(1, 2)) 
+      print("który robi niewiadomo co") 
 
-      print(subtract(1, 2)) 
+   
 
-      print(multiply(1, 2)) 
+      a = np.array([1, 2, 3, 4, 5]) 
 
-      print(divide(1, 2)) 
+      b = np.array([5, 6, 7, 8, 9]) 
+
+   
+
+      print(a + b) 
